@@ -191,3 +191,7 @@ Early-stage project, currently at **v0.4**. This version adds corpus-driven supp
 ## License
 
 MIT License. See [`LICENSE`](LICENSE).
+
+## Commercial support and collaboration
+
+For scoped engineering support, integration enquiries or technical collaboration, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Existing license terms remain unchanged.
